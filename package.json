@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-documents.mjs && vite build",
+    "build": "node scripts/restore-catalog-203.mjs && node scripts/check-documents.mjs && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
