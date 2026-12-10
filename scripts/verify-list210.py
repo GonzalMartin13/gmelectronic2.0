@@ -16,7 +16,7 @@ else:data=(R/'public'/source['pdf_filename']).read_bytes()
 assert len(data)==source['pdf_bytes'] and hashlib.sha256(data).hexdigest()==source['pdf_sha256']
 doc=fitz.open(stream=data,filetype='pdf');codes=[];prices=[]
 for i,p in enumerate(doc):
- t=p.get_text();cs=re.findall(r'C[oó]d[.:\\s]*([0-9]{1,4})',t,re.I);assert len(cs)<=16;codes.extend(cs);prices.extend(int(v.replace('.',''))for v in re.findall(r'\\$\\s*([\\d.]+)',t));assert ('APARTADO FINAL'in t)==(i>=50)
+ t=p.get_text();cs=re.findall(r'C[oó]d[.:\s]*([0-9]{1,4})',t,re.I);assert len(cs)<=16;codes.extend(cs);prices.extend(int(v.replace('.',''))for v in re.findall(r'\$\s*([\d.]+)',t));assert ('APARTADO FINAL'in t)==(i>=50)
 assert len(doc)==63 and codes==source['pdf_ordered_codes']and len(set(codes))==795
 assert all(p==expected[c]['price_ars']for c,p in zip(codes,prices))and len(prices)==795
 api='https://gm-electronics-api.onrender.com';first=get(api+'/api/v1/products?limit=100&page=1').json();products=first['data']
