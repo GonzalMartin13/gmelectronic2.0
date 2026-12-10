@@ -1,12 +1,12 @@
 import {apiGet,hasPrice} from './catalog.mjs';
 
-export const FEATURED_REVISION='2026-11-30-list203';
-export const FEATURED_LIST_DATE='2026-11-30';
+export const FEATURED_REVISION='2026-12-08-list210';
+export const FEATURED_LIST_DATE='2026-12-08';
 export const FEATURED_BOARDS=[
  {id:'carga',brand:'KOSMO · SOUL · NOGA',title:'Cargá a tu manera',description:'USB, carga rápida e inalámbrica Qi.',poster:'/promos/carga-20261118.webp',items:[
   {code:'2218',label:'Kosmo 2A · USB',note:'Económico · sin cable',available:true,posterPrice:3142},
-  {code:'4507',label:'Soul PD 20 W · USB-C',note:'Carga rápida · sin cable',available:true,posterPrice:6162},
-  {code:'1986',label:'Noga NG-Q05 · Qi',note:'Inalámbrico · para equipos Qi',available:true,posterPrice:8915}
+  {code:'4507',label:'Soul PD 20 W · USB-C',note:'Carga rápida · sin cable',available:true,posterPrice:6238},
+  {code:'1986',label:'Noga NG-Q05 · Qi',note:'Inalámbrico · para equipos Qi',available:true,posterPrice:8970}
  ]},
  {id:'netmak-bluetooth',brand:'NETMAK',title:'Netmak, sin cables',description:'Tres opciones de auriculares Bluetooth.',poster:'/promos/netmak-bluetooth-20261118.webp',items:[
   {code:'7014',label:'Netmak NM-MELOW',note:'Azul · Bluetooth 5.3',available:true,posterPrice:14231},
@@ -14,9 +14,9 @@ export const FEATURED_BOARDS=[
   {code:'7022',label:'Netmak NM-SMART',note:'Pantalla táctil · ANC',available:false,posterPrice:23719}
  ]},
  {id:'parlantes',brand:'NOGA · NETMAK · JBL',title:'Parlantes para llevar',description:'Tres parlantes portátiles para elegir.',poster:'/promos/parlantes-20261118.webp',items:[
-  {code:'1138',label:'Noga Pocket NG-PK08',note:'Azul · Bluetooth',available:true,posterPrice:10360},
+  {code:'1138',label:'Noga Pocket NG-PK08',note:'Azul · Bluetooth',available:true,posterPrice:10424},
   {code:'7053',label:'Netmak NM-MUV',note:'Gris · Bluetooth · RGB',available:false,posterPrice:15813},
-  {code:'3031',label:'JBL GO Essential 2',note:'Rojo · Bluetooth',available:true,posterPrice:63123}
+  {code:'3031',label:'JBL GO Essential 2',note:'Rojo · Bluetooth',available:true,posterPrice:63900}
  ]}
 ];
 
