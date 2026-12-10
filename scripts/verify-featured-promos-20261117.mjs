@@ -48,6 +48,11 @@ try{
  assert.equal(await posters.count(),3);assert.equal(await buttons.count(),9);
  await posters.evaluateAll(async images=>{await Promise.all(images.map(async img=>{await img.decode();if(img.naturalWidth!==720||img.naturalHeight!==960)throw Error('Poster invalid');}));});
  assert.equal(featuredQueries,0,'Promos must render without API queries');
+ const listLabel=FEATURED_LIST_DATE.split('-').reverse().join('/');
+ const dates=await page.locator('.featured-current-date').allTextContents();assert.equal(dates.length,3);assert(dates.every(text=>text.includes(listLabel)),'Visible poster dates must match supplier source');
+ assert((await page.locator('.featured-price-note').innerText()).includes(listLabel),'Visible note date must match supplier source');
+ assert((await posters.evaluateAll(images=>images.map(img=>img.alt))).every(text=>text.includes(listLabel)),'Accessible image dates must match source');
+ const downloads=page.locator('a.catalog-download');assert.equal(await downloads.count(),2);for(const link of await downloads.all())assert.equal(await link.getAttribute('href'),'/Catalogo_GM_Electronics_4x4_08Dic2026.pdf');
  for(const item of items){const tag=page.locator('[data-current-price="'+item.code+'"]');assert.equal(await tag.locator('strong').innerText(),formatARS(item.posterPrice).replace(/,00$/,''));if(!item.available)assert.equal(await tag.locator('small').innerText(),'Sin stock');assert(await tag.locator('strong').evaluate(el=>el.getBoundingClientRect().right<=el.parentElement.getBoundingClientRect().right+2),'Price overflow '+item.code);}
  const assets=[];
  for(const board of FEATURED_BOARDS){const res=await page.request.get(site+board.poster);assert(res.ok());const bytes=(await res.body()).length;assert(bytes<140000,'Poster too large');assets.push({path:board.poster,bytes});}
