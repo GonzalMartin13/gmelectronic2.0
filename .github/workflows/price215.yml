@@ -1,0 +1,29 @@
+name: Verify current prices and quote
+on:
+  push:
+    branches: [main]
+    paths: [scripts/prepare-price215.mjs, scripts/verify-price215.mjs, .github/workflows/price215.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npm run preview -- --host 127.0.0.1 > /tmp/gm-preview.log 2>&1 &
+      - run: node scripts/verify-price215.mjs
+      - run: |
+          for i in $(seq 1 40); do
+            if curl -fsS https://gmelectronic2-0.vercel.app/price-verification-215.json | grep -q '2026-12-15'; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - run: SITE=https://gmelectronic2-0.vercel.app node scripts/verify-price215.mjs
