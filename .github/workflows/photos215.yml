@@ -1,0 +1,23 @@
+name: Extract verified commercial catalog photos215
+on:
+  push:
+    branches: [main]
+    paths: [scripts/extract-commercial215.py, .github/workflows/photos215.yml]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install PyMuPDF==1.26.5 requests==2.32.5 Pillow==11.3.0
+      - run: python scripts/extract-commercial215.py
+      - run: |
+          git config user.name 'GM Catalog'
+          git config user.email 'catalog@users.noreply.github.com'
+          git add catalog/list215-image-manifest.json catalog/list215-images.json.gz.b64
+          git commit -m 'Preserve exact new product photos from commercial catalog215'
+          git push
