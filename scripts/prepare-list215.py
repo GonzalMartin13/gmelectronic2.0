@@ -2,7 +2,7 @@ import json,pathlib,re,hashlib,base64,gzip,io,collections,requests,fitz
 from PIL import Image,ImageDraw
 R=pathlib.Path(__file__).resolve().parents[1]; expected=json.loads((R/'catalog/expected-list215.json').read_text()); wanted={r['code']:r for r in expected['rows']}
 resp=requests.get('https://www.fastec.com.ar/importacion.pdf',timeout=120,headers={'User-Agent':'GM-Electronics-Catalog/215','Cache-Control':'no-cache'});resp.raise_for_status();data=resp.content
-assert data.startswith(b'%PDF-'),'Supplier did not return PDF'
+assert data.startswith(b'%PDF-'),('Supplier did not return PDF',resp.url,resp.status_code,resp.headers.get('Content-Type'),data[:600].decode('utf8','replace'))
 doc=fitz.open(stream=data,filetype='pdf');cover=doc[0].get_text()
 assert re.search(r'LISTA:\s*215\b',cover) and re.search(r'15\s*/\s*12\s*/\s*26',cover),'Supplier online version differs from attachment'
 assert len(data)==expected['attachment_bytes'] and len(doc)==117,('Supplier PDF size/version changed',len(data),len(doc))
