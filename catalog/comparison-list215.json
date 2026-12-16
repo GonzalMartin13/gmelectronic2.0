@@ -1,0 +1,2619 @@
+{
+  "task": "TAR-0051",
+  "list": 215,
+  "date": "2026-12-15",
+  "source": {
+    "bytes": 39176707,
+    "pages": 117,
+    "sha256": "7ff092079ed762e0df81acdbdf9101c35bcd03b0e6e464a7cc25d715a2cfe6fa"
+  },
+  "status": "Prepared; not applied to production",
+  "commercial_codes": 823,
+  "excluded_rows": 64,
+  "source_rows": 887,
+  "matched": 794,
+  "price_changes": 407,
+  "changes": [
+    {
+      "code": "1404",
+      "before": 6251,
+      "after": 6289,
+      "percentage": 0.6079027355623046
+    },
+    {
+      "code": "1405",
+      "before": 6251,
+      "after": 6289,
+      "percentage": 0.6079027355623046
+    },
+    {
+      "code": "2042",
+      "before": 7062,
+      "after": 7105,
+      "percentage": 0.608892664967442
+    },
+    {
+      "code": "2041",
+      "before": 7062,
+      "after": 7105,
+      "percentage": 0.608892664967442
+    },
+    {
+      "code": "2237",
+      "before": 7062,
+      "after": 7105,
+      "percentage": 0.608892664967442
+    },
+    {
+      "code": "2238",
+      "before": 7062,
+      "after": 7105,
+      "percentage": 0.608892664967442
+    },
+    {
+      "code": "1409",
+      "before": 14055,
+      "after": 14141,
+      "percentage": 0.6118818925649139
+    },
+    {
+      "code": "1406",
+      "before": 14055,
+      "after": 14141,
+      "percentage": 0.6118818925649139
+    },
+    {
+      "code": "1407",
+      "before": 14055,
+      "after": 14141,
+      "percentage": 0.6118818925649139
+    },
+    {
+      "code": "2196",
+      "before": 66499,
+      "after": 66903,
+      "percentage": 0.6075279327508731
+    },
+    {
+      "code": "0747",
+      "before": 61749,
+      "after": 62125,
+      "percentage": 0.6089167435909815
+    },
+    {
+      "code": "0760",
+      "before": 48368,
+      "after": 48662,
+      "percentage": 0.6078398941448793
+    },
+    {
+      "code": "0765",
+      "before": 4161,
+      "after": 4186,
+      "percentage": 0.6008171112713345
+    },
+    {
+      "code": "0771",
+      "before": 4161,
+      "after": 4186,
+      "percentage": 0.6008171112713345
+    },
+    {
+      "code": "2231",
+      "before": 11739,
+      "after": 11810,
+      "percentage": 0.6048215350541009
+    },
+    {
+      "code": "2233",
+      "before": 11739,
+      "after": 11810,
+      "percentage": 0.6048215350541009
+    },
+    {
+      "code": "2099",
+      "before": 22631,
+      "after": 22768,
+      "percentage": 0.605364323273383
+    },
+    {
+      "code": "3040",
+      "before": 22631,
+      "after": 22768,
+      "percentage": 0.605364323273383
+    },
+    {
+      "code": "3032",
+      "before": 63900,
+      "after": 64288,
+      "percentage": 0.6071987480438246
+    },
+    {
+      "code": "3030",
+      "before": 63900,
+      "after": 64288,
+      "percentage": 0.6071987480438246
+    },
+    {
+      "code": "3031",
+      "before": 63900,
+      "after": 64288,
+      "percentage": 0.6071987480438246
+    },
+    {
+      "code": "1723",
+      "before": 99896,
+      "after": 100503,
+      "percentage": 0.6076319372147143
+    },
+    {
+      "code": "2301",
+      "before": 43727,
+      "after": 43992,
+      "percentage": 0.6060328858599862
+    },
+    {
+      "code": "1928",
+      "before": 41747,
+      "after": 42001,
+      "percentage": 0.6084269528349395
+    },
+    {
+      "code": "1929",
+      "before": 64462,
+      "after": 64854,
+      "percentage": 0.6081102044615427
+    },
+    {
+      "code": "1932",
+      "before": 107928,
+      "after": 108584,
+      "percentage": 0.6078126158179487
+    },
+    {
+      "code": "1935",
+      "before": 187702,
+      "after": 188843,
+      "percentage": 0.607878445621246
+    },
+    {
+      "code": "2251",
+      "before": 68760,
+      "after": 69178,
+      "percentage": 0.6079115764979548
+    },
+    {
+      "code": "2252",
+      "before": 109500,
+      "after": 110166,
+      "percentage": 0.6082191780821811
+    },
+    {
+      "code": "2253",
+      "before": 179880,
+      "after": 180974,
+      "percentage": 0.6081832332666126
+    },
+    {
+      "code": "1930",
+      "before": 19977,
+      "after": 20098,
+      "percentage": 0.6056965510336854
+    },
+    {
+      "code": "2378",
+      "before": 31927,
+      "after": 32121,
+      "percentage": 0.6076361700128485
+    },
+    {
+      "code": "1972",
+      "before": 71166,
+      "after": 71599,
+      "percentage": 0.6084366129893493
+    },
+    {
+      "code": "3003",
+      "before": 19277,
+      "after": 19394,
+      "percentage": 0.6069409140426307
+    },
+    {
+      "code": "3002",
+      "before": 69251,
+      "after": 69672,
+      "percentage": 0.6079334594446317
+    },
+    {
+      "code": "3004",
+      "before": 19277,
+      "after": 19394,
+      "percentage": 0.6069409140426307
+    },
+    {
+      "code": "3005",
+      "before": 32170,
+      "after": 32365,
+      "percentage": 0.6061548026111252
+    },
+    {
+      "code": "2015",
+      "before": 69251,
+      "after": 69672,
+      "percentage": 0.6079334594446317
+    },
+    {
+      "code": "0569",
+      "before": 19007,
+      "after": 19123,
+      "percentage": 0.6103014678802587
+    },
+    {
+      "code": "0753",
+      "before": 30205,
+      "after": 30389,
+      "percentage": 0.6091706671081054
+    },
+    {
+      "code": "0025",
+      "before": 33604,
+      "after": 33809,
+      "percentage": 0.6100464230448743
+    },
+    {
+      "code": "1974",
+      "before": 36562,
+      "after": 36784,
+      "percentage": 0.6071877906022705
+    },
+    {
+      "code": "0528",
+      "before": 16027,
+      "after": 16124,
+      "percentage": 0.605228676608216
+    },
+    {
+      "code": "0223",
+      "before": 16699,
+      "after": 16800,
+      "percentage": 0.6048266363255284
+    },
+    {
+      "code": "2138",
+      "before": 21403,
+      "after": 21534,
+      "percentage": 0.6120637293837383
+    },
+    {
+      "code": "2152",
+      "before": 32194,
+      "after": 32390,
+      "percentage": 0.6088090948624059
+    },
+    {
+      "code": "1097",
+      "before": 18082,
+      "after": 18192,
+      "percentage": 0.608339785421963
+    },
+    {
+      "code": "2089",
+      "before": 25648,
+      "after": 25804,
+      "percentage": 0.6082345601996275
+    },
+    {
+      "code": "0766",
+      "before": 53657,
+      "after": 53983,
+      "percentage": 0.6075628529362387
+    },
+    {
+      "code": "2996",
+      "before": 19216,
+      "after": 18738,
+      "percentage": -2.487510407993343
+    },
+    {
+      "code": "2997",
+      "before": 29859,
+      "after": 30041,
+      "percentage": 0.6095314645500505
+    },
+    {
+      "code": "1217",
+      "before": 2961,
+      "after": 4469,
+      "percentage": 50.928740290442406
+    },
+    {
+      "code": "0520",
+      "before": 12917,
+      "after": 12996,
+      "percentage": 0.6115971200743253
+    },
+    {
+      "code": "1282",
+      "before": 25357,
+      "after": 25511,
+      "percentage": 0.607327365224597
+    },
+    {
+      "code": "1283",
+      "before": 25357,
+      "after": 25511,
+      "percentage": 0.607327365224597
+    },
+    {
+      "code": "2047",
+      "before": 4157,
+      "after": 4182,
+      "percentage": 0.6013952369497311
+    },
+    {
+      "code": "2334",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2335",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2337",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2338",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2221",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2222",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2225",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2227",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2321",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2322",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2323",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2324",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2325",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "3020",
+      "before": 26095,
+      "after": 15890,
+      "percentage": -39.10710864150221
+    },
+    {
+      "code": "1192",
+      "before": 31170,
+      "after": 30639,
+      "percentage": -1.70356111645813
+    },
+    {
+      "code": "2326",
+      "before": 40506,
+      "after": 39650,
+      "percentage": -2.113267170295763
+    },
+    {
+      "code": "2327",
+      "before": 40506,
+      "after": 39650,
+      "percentage": -2.113267170295763
+    },
+    {
+      "code": "2333",
+      "before": 48975,
+      "after": 49273,
+      "percentage": 0.6084737110770844
+    },
+    {
+      "code": "3066",
+      "before": 2866,
+      "after": 2884,
+      "percentage": 0.6280530355896818
+    },
+    {
+      "code": "0999",
+      "before": 6133,
+      "after": 6170,
+      "percentage": 0.6032936572639924
+    },
+    {
+      "code": "3137",
+      "before": 5264,
+      "after": 5296,
+      "percentage": 0.6079027355623046
+    },
+    {
+      "code": "3021",
+      "before": 5790,
+      "after": 5826,
+      "percentage": 0.6217616580310947
+    },
+    {
+      "code": "1984",
+      "before": 5790,
+      "after": 5826,
+      "percentage": 0.6217616580310947
+    },
+    {
+      "code": "1320",
+      "before": 9058,
+      "after": 9113,
+      "percentage": 0.6071980569662072
+    },
+    {
+      "code": "3015",
+      "before": 11607,
+      "after": 11678,
+      "percentage": 0.611699836305668
+    },
+    {
+      "code": "3041",
+      "before": 9949,
+      "after": 10009,
+      "percentage": 0.6030756859985997
+    },
+    {
+      "code": "1981",
+      "before": 16726,
+      "after": 16828,
+      "percentage": 0.6098290087289238
+    },
+    {
+      "code": "1979",
+      "before": 27182,
+      "after": 27347,
+      "percentage": 0.607019351041127
+    },
+    {
+      "code": "1734",
+      "before": 50633,
+      "after": 50941,
+      "percentage": 0.6082989354768698
+    },
+    {
+      "code": "1978",
+      "before": 26649,
+      "after": 26811,
+      "percentage": 0.6079027355623046
+    },
+    {
+      "code": "1799",
+      "before": 47968,
+      "after": 48260,
+      "percentage": 0.6087391594396196
+    },
+    {
+      "code": "1794",
+      "before": 6240,
+      "after": 6278,
+      "percentage": 0.6089743589743568
+    },
+    {
+      "code": "1036",
+      "before": 6240,
+      "after": 6278,
+      "percentage": 0.6089743589743568
+    },
+    {
+      "code": "1142",
+      "before": 9674,
+      "after": 9732,
+      "percentage": 0.5995451726276579
+    },
+    {
+      "code": "1026",
+      "before": 8794,
+      "after": 8848,
+      "percentage": 0.6140550375255849
+    },
+    {
+      "code": "1039",
+      "before": 7524,
+      "after": 7570,
+      "percentage": 0.611376927166396
+    },
+    {
+      "code": "1027",
+      "before": 10067,
+      "after": 10129,
+      "percentage": 0.6158736465679882
+    },
+    {
+      "code": "1028",
+      "before": 9508,
+      "after": 9566,
+      "percentage": 0.6100126209507728
+    },
+    {
+      "code": "1783",
+      "before": 27768,
+      "after": 27936,
+      "percentage": 0.6050129645635227
+    },
+    {
+      "code": "1601",
+      "before": 39480,
+      "after": 39720,
+      "percentage": 0.6079027355623046
+    },
+    {
+      "code": "1451",
+      "before": 56851,
+      "after": 57197,
+      "percentage": 0.6086084677490389
+    },
+    {
+      "code": "3090",
+      "before": 51061,
+      "after": 51371,
+      "percentage": 0.6071169777325247
+    },
+    {
+      "code": "3091",
+      "before": 70932,
+      "after": 71364,
+      "percentage": 0.6090340043985787
+    },
+    {
+      "code": "0970",
+      "before": 13694,
+      "after": 13778,
+      "percentage": 0.6134073316781175
+    },
+    {
+      "code": "0971",
+      "before": 19745,
+      "after": 19865,
+      "percentage": 0.6077487971638318
+    },
+    {
+      "code": "1605",
+      "before": 6401,
+      "after": 6706,
+      "percentage": 4.76488048742385
+    },
+    {
+      "code": "2124",
+      "before": 6967,
+      "after": 8709,
+      "percentage": 25.00358834505525
+    },
+    {
+      "code": "3118",
+      "before": 28739,
+      "after": 26126,
+      "percentage": -9.092174397160658
+    },
+    {
+      "code": "7014",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7015",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7016",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7017",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7018",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7020",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7019",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7021",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7022",
+      "before": 23719,
+      "after": 24200,
+      "percentage": 2.0279101142544054
+    },
+    {
+      "code": "7076",
+      "before": 20556,
+      "after": 20973,
+      "percentage": 2.028604786923527
+    },
+    {
+      "code": "7122",
+      "before": 22138,
+      "after": 22586,
+      "percentage": 2.0236697081940536
+    },
+    {
+      "code": "7092",
+      "before": 15813,
+      "after": 16133,
+      "percentage": 2.0236514260418614
+    },
+    {
+      "code": "7052",
+      "before": 23719,
+      "after": 24200,
+      "percentage": 2.0279101142544054
+    },
+    {
+      "code": "7070",
+      "before": 58506,
+      "after": 59692,
+      "percentage": 2.0271425152975864
+    },
+    {
+      "code": "7071",
+      "before": 58506,
+      "after": 59692,
+      "percentage": 2.0271425152975864
+    },
+    {
+      "code": "7112",
+      "before": 61669,
+      "after": 62919,
+      "percentage": 2.0269503316090676
+    },
+    {
+      "code": "7086",
+      "before": 210307,
+      "after": 214569,
+      "percentage": 2.0265611700989616
+    },
+    {
+      "code": "7087",
+      "before": 210307,
+      "after": 214569,
+      "percentage": 2.0265611700989616
+    },
+    {
+      "code": "7088",
+      "before": 313088,
+      "after": 319433,
+      "percentage": 2.026586774325434
+    },
+    {
+      "code": "7089",
+      "before": 36369,
+      "after": 37106,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "7038",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7039",
+      "before": 18975,
+      "after": 19360,
+      "percentage": 2.0289855072463725
+    },
+    {
+      "code": "7040",
+      "before": 30044,
+      "after": 30653,
+      "percentage": 2.0270270270270174
+    },
+    {
+      "code": "7055",
+      "before": 29569,
+      "after": 30169,
+      "percentage": 2.0291521525922507
+    },
+    {
+      "code": "7053",
+      "before": 15813,
+      "after": 16133,
+      "percentage": 2.0236514260418614
+    },
+    {
+      "code": "7008",
+      "before": 12334,
+      "after": 12584,
+      "percentage": 2.0269174639208742
+    },
+    {
+      "code": "7007",
+      "before": 12334,
+      "after": 12584,
+      "percentage": 2.0269174639208742
+    },
+    {
+      "code": "7056",
+      "before": 18817,
+      "after": 19198,
+      "percentage": 2.024764840303983
+    },
+    {
+      "code": "7041",
+      "before": 24351,
+      "after": 24845,
+      "percentage": 2.0286641205699896
+    },
+    {
+      "code": "7102",
+      "before": 3321,
+      "after": 3388,
+      "percentage": 2.0174646190906254
+    },
+    {
+      "code": "7101",
+      "before": 3558,
+      "after": 3630,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7103",
+      "before": 3953,
+      "after": 4033,
+      "percentage": 2.0237794080445237
+    },
+    {
+      "code": "7049",
+      "before": 7748,
+      "after": 7905,
+      "percentage": 2.0263293753226552
+    },
+    {
+      "code": "7050",
+      "before": 7748,
+      "after": 7905,
+      "percentage": 2.0263293753226552
+    },
+    {
+      "code": "7051",
+      "before": 7748,
+      "after": 7905,
+      "percentage": 2.0263293753226552
+    },
+    {
+      "code": "7059",
+      "before": 6246,
+      "after": 6373,
+      "percentage": 2.0333013128402078
+    },
+    {
+      "code": "7057",
+      "before": 7511,
+      "after": 7663,
+      "percentage": 2.0236985754227055
+    },
+    {
+      "code": "7058",
+      "before": 7511,
+      "after": 7663,
+      "percentage": 2.0236985754227055
+    },
+    {
+      "code": "7097",
+      "before": 12808,
+      "after": 13068,
+      "percentage": 2.0299812617114332
+    },
+    {
+      "code": "7123",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7096",
+      "before": 17394,
+      "after": 17746,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7119",
+      "before": 19766,
+      "after": 20166,
+      "percentage": 2.0236770211474298
+    },
+    {
+      "code": "7098",
+      "before": 22928,
+      "after": 23393,
+      "percentage": 2.028087927424993
+    },
+    {
+      "code": "7000",
+      "before": 6167,
+      "after": 6292,
+      "percentage": 2.0269174639208742
+    },
+    {
+      "code": "7064",
+      "before": 12176,
+      "after": 12422,
+      "percentage": 2.020367936925105
+    },
+    {
+      "code": "7062",
+      "before": 36369,
+      "after": 37106,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "7063",
+      "before": 36369,
+      "after": 37106,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "7093",
+      "before": 34788,
+      "after": 35493,
+      "percentage": 2.026560883063122
+    },
+    {
+      "code": "7100",
+      "before": 36369,
+      "after": 37106,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "7061",
+      "before": 41113,
+      "after": 41946,
+      "percentage": 2.0261231240726874
+    },
+    {
+      "code": "7065",
+      "before": 39531,
+      "after": 40333,
+      "percentage": 2.0287875338341976
+    },
+    {
+      "code": "7104",
+      "before": 3004,
+      "after": 3065,
+      "percentage": 2.030625832223709
+    },
+    {
+      "code": "7107",
+      "before": 6167,
+      "after": 6292,
+      "percentage": 2.0269174639208742
+    },
+    {
+      "code": "7108",
+      "before": 7906,
+      "after": 8067,
+      "percentage": 2.0364280293448056
+    },
+    {
+      "code": "7106",
+      "before": 11069,
+      "after": 11293,
+      "percentage": 2.0236697081940536
+    },
+    {
+      "code": "7105",
+      "before": 9725,
+      "after": 9922,
+      "percentage": 2.025706940874028
+    },
+    {
+      "code": "7054",
+      "before": 12650,
+      "after": 12906,
+      "percentage": 2.0237154150197556
+    },
+    {
+      "code": "7075",
+      "before": 49019,
+      "after": 50012,
+      "percentage": 2.025745119239475
+    },
+    {
+      "code": "7073",
+      "before": 102782,
+      "after": 104865,
+      "percentage": 2.0266194469848786
+    },
+    {
+      "code": "7060",
+      "before": 72738,
+      "after": 74212,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "7074",
+      "before": 30044,
+      "after": 30653,
+      "percentage": 2.0270270270270174
+    },
+    {
+      "code": "7069",
+      "before": 18975,
+      "after": 19360,
+      "percentage": 2.0289855072463725
+    },
+    {
+      "code": "7094",
+      "before": 34788,
+      "after": 35493,
+      "percentage": 2.026560883063122
+    },
+    {
+      "code": "7042",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7044",
+      "before": 5297,
+      "after": 5405,
+      "percentage": 2.038889937700583
+    },
+    {
+      "code": "7028",
+      "before": 3479,
+      "after": 3549,
+      "percentage": 2.012072434607637
+    },
+    {
+      "code": "7091",
+      "before": 39531,
+      "after": 40333,
+      "percentage": 2.0287875338341976
+    },
+    {
+      "code": "7072",
+      "before": 21347,
+      "after": 21780,
+      "percentage": 2.028388063896558
+    },
+    {
+      "code": "7035",
+      "before": 16208,
+      "after": 16536,
+      "percentage": 2.023692003948674
+    },
+    {
+      "code": "7036",
+      "before": 19766,
+      "after": 20166,
+      "percentage": 2.0236770211474298
+    },
+    {
+      "code": "7113",
+      "before": 3479,
+      "after": 3549,
+      "percentage": 2.012072434607637
+    },
+    {
+      "code": "7114",
+      "before": 6167,
+      "after": 6292,
+      "percentage": 2.0269174639208742
+    },
+    {
+      "code": "7115",
+      "before": 23719,
+      "after": 24200,
+      "percentage": 2.0279101142544054
+    },
+    {
+      "code": "7111",
+      "before": 7432,
+      "after": 7583,
+      "percentage": 2.0317545748116173
+    },
+    {
+      "code": "7116",
+      "before": 9013,
+      "after": 9196,
+      "percentage": 2.0304005325640695
+    },
+    {
+      "code": "7110",
+      "before": 9646,
+      "after": 9841,
+      "percentage": 2.021563342318067
+    },
+    {
+      "code": "7048",
+      "before": 6641,
+      "after": 6776,
+      "percentage": 2.0328263815690306
+    },
+    {
+      "code": "7046",
+      "before": 5693,
+      "after": 5808,
+      "percentage": 2.0200245916037307
+    },
+    {
+      "code": "7047",
+      "before": 7116,
+      "after": 7260,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7045",
+      "before": 9488,
+      "after": 9680,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7001",
+      "before": 4507,
+      "after": 4598,
+      "percentage": 2.019081428888403
+    },
+    {
+      "code": "7002",
+      "before": 4744,
+      "after": 4840,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7099",
+      "before": 10594,
+      "after": 10809,
+      "percentage": 2.0294506324334494
+    },
+    {
+      "code": "7025",
+      "before": 4428,
+      "after": 4517,
+      "percentage": 2.009936766034337
+    },
+    {
+      "code": "7026",
+      "before": 5534,
+      "after": 5647,
+      "percentage": 2.041922659920492
+    },
+    {
+      "code": "7066",
+      "before": 1977,
+      "after": 2017,
+      "percentage": 2.0232675771370667
+    },
+    {
+      "code": "7067",
+      "before": 3083,
+      "after": 3146,
+      "percentage": 2.043464158287378
+    },
+    {
+      "code": "7043",
+      "before": 4823,
+      "after": 4921,
+      "percentage": 2.0319303338171224
+    },
+    {
+      "code": "7109",
+      "before": 6325,
+      "after": 6453,
+      "percentage": 2.0237154150197556
+    },
+    {
+      "code": "7077",
+      "before": 25300,
+      "after": 25813,
+      "percentage": 2.0276679841897183
+    },
+    {
+      "code": "7003",
+      "before": 4744,
+      "after": 4840,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7023",
+      "before": 6531,
+      "after": 6663,
+      "percentage": 2.021129995406512
+    },
+    {
+      "code": "7024",
+      "before": 8839,
+      "after": 9018,
+      "percentage": 2.0251159633442706
+    },
+    {
+      "code": "7029",
+      "before": 26881,
+      "after": 27426,
+      "percentage": 2.027454335776202
+    },
+    {
+      "code": "7030",
+      "before": 33997,
+      "after": 34686,
+      "percentage": 2.0266494102420873
+    },
+    {
+      "code": "7032",
+      "before": 37950,
+      "after": 38719,
+      "percentage": 2.026350461133064
+    },
+    {
+      "code": "7031",
+      "before": 35578,
+      "after": 36299,
+      "percentage": 2.026533250885376
+    },
+    {
+      "code": "7033",
+      "before": 52814,
+      "after": 53884,
+      "percentage": 2.0259779603892802
+    },
+    {
+      "code": "7034",
+      "before": 59297,
+      "after": 60499,
+      "percentage": 2.027084000876944
+    },
+    {
+      "code": "7009",
+      "before": 5376,
+      "after": 5485,
+      "percentage": 2.027529761904767
+    },
+    {
+      "code": "7010",
+      "before": 4744,
+      "after": 4840,
+      "percentage": 2.023608768971341
+    },
+    {
+      "code": "7011",
+      "before": 6009,
+      "after": 6131,
+      "percentage": 2.0302879014811204
+    },
+    {
+      "code": "7012",
+      "before": 5060,
+      "after": 5163,
+      "percentage": 2.0355731225296436
+    },
+    {
+      "code": "7013",
+      "before": 9013,
+      "after": 9196,
+      "percentage": 2.0304005325640695
+    },
+    {
+      "code": "7006",
+      "before": 6799,
+      "after": 6937,
+      "percentage": 2.029710251507577
+    },
+    {
+      "code": "7117",
+      "before": 7511,
+      "after": 7663,
+      "percentage": 2.0236985754227055
+    },
+    {
+      "code": "7005",
+      "before": 11069,
+      "after": 11293,
+      "percentage": 2.0236697081940536
+    },
+    {
+      "code": "7004",
+      "before": 20952,
+      "after": 21376,
+      "percentage": 2.023673157693784
+    },
+    {
+      "code": "7027",
+      "before": 8697,
+      "after": 8873,
+      "percentage": 2.0236863286190676
+    },
+    {
+      "code": "7120",
+      "before": 5534,
+      "after": 5647,
+      "percentage": 2.041922659920492
+    },
+    {
+      "code": "7082",
+      "before": 11859,
+      "after": 12100,
+      "percentage": 2.0322118222447116
+    },
+    {
+      "code": "7084",
+      "before": 14231,
+      "after": 14520,
+      "percentage": 2.0307778792776343
+    },
+    {
+      "code": "7080",
+      "before": 19370,
+      "after": 19763,
+      "percentage": 2.0289106866288042
+    },
+    {
+      "code": "7083",
+      "before": 19766,
+      "after": 20166,
+      "percentage": 2.0236770211474298
+    },
+    {
+      "code": "7078",
+      "before": 23719,
+      "after": 24200,
+      "percentage": 2.0279101142544054
+    },
+    {
+      "code": "7079",
+      "before": 34788,
+      "after": 35493,
+      "percentage": 2.026560883063122
+    },
+    {
+      "code": "7081",
+      "before": 45856,
+      "after": 46786,
+      "percentage": 2.028087927424993
+    },
+    {
+      "code": "7121",
+      "before": 51391,
+      "after": 52432,
+      "percentage": 2.02564651398105
+    },
+    {
+      "code": "7085",
+      "before": 118594,
+      "after": 120998,
+      "percentage": 2.027084000876944
+    },
+    {
+      "code": "7037",
+      "before": 45856,
+      "after": 46786,
+      "percentage": 2.028087927424993
+    },
+    {
+      "code": "7095",
+      "before": 23719,
+      "after": 24200,
+      "percentage": 2.0279101142544054
+    },
+    {
+      "code": "7090",
+      "before": 36369,
+      "after": 37106,
+      "percentage": 2.026451098462978
+    },
+    {
+      "code": "4523",
+      "before": 4348,
+      "after": 4375,
+      "percentage": 0.6209751609935532
+    },
+    {
+      "code": "4524",
+      "before": 4348,
+      "after": 4375,
+      "percentage": 0.6209751609935532
+    },
+    {
+      "code": "4500",
+      "before": 5598,
+      "after": 5633,
+      "percentage": 0.6252232940335833
+    },
+    {
+      "code": "4501",
+      "before": 5598,
+      "after": 5633,
+      "percentage": 0.6252232940335833
+    },
+    {
+      "code": "6000",
+      "before": 17995,
+      "after": 18105,
+      "percentage": 0.6112809113642648
+    },
+    {
+      "code": "6001",
+      "before": 17995,
+      "after": 18105,
+      "percentage": 0.6112809113642648
+    },
+    {
+      "code": "6002",
+      "before": 17995,
+      "after": 18105,
+      "percentage": 0.6112809113642648
+    },
+    {
+      "code": "6003",
+      "before": 17995,
+      "after": 18105,
+      "percentage": 0.6112809113642648
+    },
+    {
+      "code": "4505",
+      "before": 19995,
+      "after": 20116,
+      "percentage": 0.6051512878219478
+    },
+    {
+      "code": "4502",
+      "before": 19995,
+      "after": 20116,
+      "percentage": 0.6051512878219478
+    },
+    {
+      "code": "4503",
+      "before": 19995,
+      "after": 20116,
+      "percentage": 0.6051512878219478
+    },
+    {
+      "code": "4504",
+      "before": 19995,
+      "after": 20116,
+      "percentage": 0.6051512878219478
+    },
+    {
+      "code": "4506",
+      "before": 19995,
+      "after": 20116,
+      "percentage": 0.6051512878219478
+    },
+    {
+      "code": "4508",
+      "before": 5838,
+      "after": 5874,
+      "percentage": 0.6166495375128367
+    },
+    {
+      "code": "4509",
+      "before": 5838,
+      "after": 5874,
+      "percentage": 0.6166495375128367
+    },
+    {
+      "code": "4510",
+      "before": 10637,
+      "after": 10702,
+      "percentage": 0.6110745510952365
+    },
+    {
+      "code": "4515",
+      "before": 10957,
+      "after": 11024,
+      "percentage": 0.6114812448662965
+    },
+    {
+      "code": "4518",
+      "before": 19045,
+      "after": 19160,
+      "percentage": 0.6038330270412118
+    },
+    {
+      "code": "4519",
+      "before": 19045,
+      "after": 19160,
+      "percentage": 0.6038330270412118
+    },
+    {
+      "code": "4520",
+      "before": 19045,
+      "after": 19160,
+      "percentage": 0.6038330270412118
+    },
+    {
+      "code": "4511",
+      "before": 23615,
+      "after": 23759,
+      "percentage": 0.6097819182722786
+    },
+    {
+      "code": "4512",
+      "before": 37327,
+      "after": 37554,
+      "percentage": 0.6081388807029686
+    },
+    {
+      "code": "4516",
+      "before": 12950,
+      "after": 13029,
+      "percentage": 0.6100386100386102
+    },
+    {
+      "code": "4513",
+      "before": 17521,
+      "after": 17628,
+      "percentage": 0.6106957365447085
+    },
+    {
+      "code": "4514",
+      "before": 21330,
+      "after": 20693,
+      "percentage": -2.986404125644637
+    },
+    {
+      "code": "1514",
+      "before": 21330,
+      "after": 20693,
+      "percentage": -2.986404125644637
+    },
+    {
+      "code": "4526",
+      "before": 10424,
+      "after": 10487,
+      "percentage": 0.6043745203376805
+    },
+    {
+      "code": "4527",
+      "before": 20196,
+      "after": 20318,
+      "percentage": 0.6040800158447324
+    },
+    {
+      "code": "4507",
+      "before": 6238,
+      "after": 6276,
+      "percentage": 0.6091696056428342
+    },
+    {
+      "code": "4521",
+      "before": 3257,
+      "after": 3277,
+      "percentage": 0.614062020264039
+    },
+    {
+      "code": "4525",
+      "before": 3257,
+      "after": 3277,
+      "percentage": 0.614062020264039
+    },
+    {
+      "code": "4522",
+      "before": 45588,
+      "after": 45865,
+      "percentage": 0.6076160393085894
+    },
+    {
+      "code": "1428",
+      "before": 12595,
+      "after": 12820,
+      "percentage": 1.7864231838030875
+    },
+    {
+      "code": "1429",
+      "before": 14610,
+      "after": 14871,
+      "percentage": 1.7864476386036943
+    },
+    {
+      "code": "2056",
+      "before": 1390,
+      "after": 1415,
+      "percentage": 1.7985611510791477
+    },
+    {
+      "code": "3497",
+      "before": 24626,
+      "after": 24775,
+      "percentage": 0.6050515715097848
+    },
+    {
+      "code": "3509",
+      "before": 24626,
+      "after": 24775,
+      "percentage": 0.6050515715097848
+    },
+    {
+      "code": "1917",
+      "before": 24626,
+      "after": 24775,
+      "percentage": 0.6050515715097848
+    },
+    {
+      "code": "3510",
+      "before": 24626,
+      "after": 24775,
+      "percentage": 0.6050515715097848
+    },
+    {
+      "code": "3496",
+      "before": 24626,
+      "after": 24775,
+      "percentage": 0.6050515715097848
+    },
+    {
+      "code": "3508",
+      "before": 35913,
+      "after": 36131,
+      "percentage": 0.6070225266616491
+    },
+    {
+      "code": "3506",
+      "before": 39333,
+      "after": 39572,
+      "percentage": 0.6076322680700574
+    },
+    {
+      "code": "3505",
+      "before": 39333,
+      "after": 39572,
+      "percentage": 0.6076322680700574
+    },
+    {
+      "code": "3507",
+      "before": 44463,
+      "after": 41292,
+      "percentage": -7.13177248498752
+    },
+    {
+      "code": "3513",
+      "before": 44463,
+      "after": 44733,
+      "percentage": 0.6072464745968453
+    },
+    {
+      "code": "3500",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3498",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3491",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3501",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3502",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3499",
+      "before": 50278,
+      "after": 50583,
+      "percentage": 0.6066271530291489
+    },
+    {
+      "code": "3503",
+      "before": 125409,
+      "after": 123877,
+      "percentage": -1.2216029152612662
+    },
+    {
+      "code": "3504",
+      "before": 125409,
+      "after": 123877,
+      "percentage": -1.2216029152612662
+    },
+    {
+      "code": "3096",
+      "before": 8551,
+      "after": 8603,
+      "percentage": 0.6081160098234228
+    },
+    {
+      "code": "3097",
+      "before": 8551,
+      "after": 8603,
+      "percentage": 0.6081160098234228
+    },
+    {
+      "code": "3113",
+      "before": 11150,
+      "after": 11218,
+      "percentage": 0.6098654708520224
+    },
+    {
+      "code": "3102",
+      "before": 17557,
+      "after": 17664,
+      "percentage": 0.6094435267984366
+    },
+    {
+      "code": "3099",
+      "before": 14137,
+      "after": 14223,
+      "percentage": 0.6083327438636266
+    },
+    {
+      "code": "3101",
+      "before": 14137,
+      "after": 14223,
+      "percentage": 0.6083327438636266
+    },
+    {
+      "code": "3103",
+      "before": 18925,
+      "after": 19040,
+      "percentage": 0.6076618229854613
+    },
+    {
+      "code": "3104",
+      "before": 18925,
+      "after": 19040,
+      "percentage": 0.6076618229854613
+    },
+    {
+      "code": "3105",
+      "before": 19153,
+      "after": 19270,
+      "percentage": 0.610870359734772
+    },
+    {
+      "code": "3106",
+      "before": 22346,
+      "after": 22481,
+      "percentage": 0.604134968226977
+    },
+    {
+      "code": "3114",
+      "before": 115376,
+      "after": 116078,
+      "percentage": 0.6084454305921527
+    },
+    {
+      "code": "1523",
+      "before": 87578,
+      "after": 88111,
+      "percentage": 0.6086003334170753
+    },
+    {
+      "code": "1524",
+      "before": 99589,
+      "after": 100194,
+      "percentage": 0.6074968118968904
+    },
+    {
+      "code": "0698",
+      "before": 17710,
+      "after": 17817,
+      "percentage": 0.6041784302653896
+    },
+    {
+      "code": "0695",
+      "before": 10631,
+      "after": 10696,
+      "percentage": 0.6114194337315304
+    },
+    {
+      "code": "0693",
+      "before": 5960,
+      "after": 5996,
+      "percentage": 0.6040268456375841
+    },
+    {
+      "code": "5001",
+      "before": 9340,
+      "after": 9397,
+      "percentage": 0.6102783725909999
+    },
+    {
+      "code": "5002",
+      "before": 9340,
+      "after": 9397,
+      "percentage": 0.6102783725909999
+    },
+    {
+      "code": "5007",
+      "before": 9366,
+      "after": 9423,
+      "percentage": 0.6085842408712461
+    },
+    {
+      "code": "5003",
+      "before": 9800,
+      "after": 9860,
+      "percentage": 0.612244897959191
+    },
+    {
+      "code": "5005",
+      "before": 8497,
+      "after": 8548,
+      "percentage": 0.600211839472764
+    },
+    {
+      "code": "5008",
+      "before": 8642,
+      "after": 8694,
+      "percentage": 0.6017125665355172
+    },
+    {
+      "code": "2108",
+      "before": 5083,
+      "after": 5114,
+      "percentage": 0.6098760574463791
+    },
+    {
+      "code": "2114",
+      "before": 6751,
+      "after": 6792,
+      "percentage": 0.6073174344541465
+    },
+    {
+      "code": "1408",
+      "before": 10167,
+      "after": 10228,
+      "percentage": 0.5999803285138272
+    },
+    {
+      "code": "2602",
+      "before": 4550,
+      "after": 4577,
+      "percentage": 0.5934065934065869
+    },
+    {
+      "code": "2606",
+      "before": 6204,
+      "after": 6242,
+      "percentage": 0.6125080593165633
+    },
+    {
+      "code": "0103",
+      "before": 2120,
+      "after": 2133,
+      "percentage": 0.6132075471698029
+    },
+    {
+      "code": "1526",
+      "before": 3231,
+      "after": 3251,
+      "percentage": 0.6190034045187254
+    },
+    {
+      "code": "0749",
+      "before": 3671,
+      "after": 3693,
+      "percentage": 0.5992917461182135
+    },
+    {
+      "code": "1527",
+      "before": 3335,
+      "after": 3355,
+      "percentage": 0.599700149925031
+    },
+    {
+      "code": "1532",
+      "before": 3877,
+      "after": 3901,
+      "percentage": 0.6190353366004597
+    },
+    {
+      "code": "1531",
+      "before": 4498,
+      "after": 4525,
+      "percentage": 0.6002667852378796
+    },
+    {
+      "code": "1534",
+      "before": 7264,
+      "after": 7308,
+      "percentage": 0.6057268722466924
+    },
+    {
+      "code": "2211",
+      "before": 5025,
+      "after": 5056,
+      "percentage": 0.6169154228855778
+    },
+    {
+      "code": "2212",
+      "before": 5025,
+      "after": 5056,
+      "percentage": 0.6169154228855778
+    },
+    {
+      "code": "2216",
+      "before": 18624,
+      "after": 18737,
+      "percentage": 0.6067439862542878
+    },
+    {
+      "code": "2243",
+      "before": 18202,
+      "after": 18313,
+      "percentage": 0.609823096363038
+    },
+    {
+      "code": "2244",
+      "before": 20982,
+      "after": 21109,
+      "percentage": 0.605280716804879
+    },
+    {
+      "code": "2550",
+      "before": 10484,
+      "after": 10671,
+      "percentage": 1.7836703548264055
+    },
+    {
+      "code": "2548",
+      "before": 10484,
+      "after": 10671,
+      "percentage": 1.7836703548264055
+    },
+    {
+      "code": "2556",
+      "before": 13542,
+      "after": 13785,
+      "percentage": 1.7944173681878617
+    },
+    {
+      "code": "3012",
+      "before": 13542,
+      "after": 13785,
+      "percentage": 1.7944173681878617
+    },
+    {
+      "code": "2551",
+      "before": 13542,
+      "after": 13785,
+      "percentage": 1.7944173681878617
+    },
+    {
+      "code": "2552",
+      "before": 11460,
+      "after": 11665,
+      "percentage": 1.7888307155322858
+    },
+    {
+      "code": "2553",
+      "before": 11460,
+      "after": 11665,
+      "percentage": 1.7888307155322858
+    },
+    {
+      "code": "2568",
+      "before": 14427,
+      "after": 14685,
+      "percentage": 1.7883135787065907
+    },
+    {
+      "code": "2557",
+      "before": 14427,
+      "after": 14685,
+      "percentage": 1.7883135787065907
+    },
+    {
+      "code": "2554",
+      "before": 14648,
+      "after": 14910,
+      "percentage": 1.7886400873839525
+    },
+    {
+      "code": "2561",
+      "before": 14648,
+      "after": 14910,
+      "percentage": 1.7886400873839525
+    },
+    {
+      "code": "2560",
+      "before": 15983,
+      "after": 16270,
+      "percentage": 1.7956578865044204
+    },
+    {
+      "code": "2558",
+      "before": 15983,
+      "after": 16270,
+      "percentage": 1.7956578865044204
+    },
+    {
+      "code": "2563",
+      "before": 11515,
+      "after": 11722,
+      "percentage": 1.7976552323056838
+    },
+    {
+      "code": "2564",
+      "before": 19070,
+      "after": 19411,
+      "percentage": 1.788148925013111
+    },
+    {
+      "code": "2566",
+      "before": 26900,
+      "after": 27382,
+      "percentage": 1.7918215613382804
+    },
+    {
+      "code": "2567",
+      "before": 29479,
+      "after": 30007,
+      "percentage": 1.7911055327521241
+    },
+    {
+      "code": "2565",
+      "before": 52510,
+      "after": 53451,
+      "percentage": 1.7920396115025605
+    },
+    {
+      "code": "2549",
+      "before": 2964,
+      "after": 3017,
+      "percentage": 1.7881241565452122
+    },
+    {
+      "code": "1201",
+      "before": 4058,
+      "after": 4083,
+      "percentage": 0.6160670280926483
+    },
+    {
+      "code": "1202",
+      "before": 5067,
+      "after": 5097,
+      "percentage": 0.5920663114268754
+    },
+    {
+      "code": "1203",
+      "before": 5739,
+      "after": 5773,
+      "percentage": 0.5924377069175923
+    },
+    {
+      "code": "1204",
+      "before": 6411,
+      "after": 6450,
+      "percentage": 0.6083294337856815
+    },
+    {
+      "code": "1769",
+      "before": 4869,
+      "after": 4957,
+      "percentage": 1.8073526391456207
+    },
+    {
+      "code": "2026",
+      "before": 6185,
+      "after": 6296,
+      "percentage": 1.7946645109135018
+    },
+    {
+      "code": "2018",
+      "before": 3027,
+      "after": 3235,
+      "percentage": 6.871489924017182
+    },
+    {
+      "code": "3191",
+      "before": 23689,
+      "after": 24113,
+      "percentage": 1.7898602727004054
+    },
+    {
+      "code": "3185",
+      "before": 928,
+      "after": 945,
+      "percentage": 1.8318965517241326
+    },
+    {
+      "code": "1244",
+      "before": 1448,
+      "after": 1474,
+      "percentage": 1.7955801104972302
+    },
+    {
+      "code": "1246",
+      "before": 2290,
+      "after": 2331,
+      "percentage": 1.7903930131004442
+    },
+    {
+      "code": "1243",
+      "before": 4448,
+      "after": 4528,
+      "percentage": 1.7985611510791477
+    },
+    {
+      "code": "1245",
+      "before": 4448,
+      "after": 4528,
+      "percentage": 1.7985611510791477
+    },
+    {
+      "code": "2162",
+      "before": 4211,
+      "after": 4287,
+      "percentage": 1.80479696034197
+    },
+    {
+      "code": "1775",
+      "before": 1027,
+      "after": 1045,
+      "percentage": 1.7526777020447915
+    },
+    {
+      "code": "1776",
+      "before": 1053,
+      "after": 1072,
+      "percentage": 1.8043684710351338
+    },
+    {
+      "code": "1774",
+      "before": 1500,
+      "after": 1527,
+      "percentage": 1.8000000000000016
+    },
+    {
+      "code": "2029",
+      "before": 921,
+      "after": 938,
+      "percentage": 1.8458197611292082
+    },
+    {
+      "code": "2025",
+      "before": 1316,
+      "after": 1340,
+      "percentage": 1.823708206686936
+    },
+    {
+      "code": "1267",
+      "before": 4448,
+      "after": 4528,
+      "percentage": 1.7985611510791477
+    },
+    {
+      "code": "2163",
+      "before": 1579,
+      "after": 1608,
+      "percentage": 1.8366054464851178
+    },
+    {
+      "code": "2164",
+      "before": 1053,
+      "after": 1072,
+      "percentage": 1.8043684710351338
+    },
+    {
+      "code": "2160",
+      "before": 1421,
+      "after": 1447,
+      "percentage": 1.8296973961998697
+    },
+    {
+      "code": "2270",
+      "before": 645,
+      "after": 656,
+      "percentage": 1.7054263565891459
+    },
+    {
+      "code": "2271",
+      "before": 2343,
+      "after": 2385,
+      "percentage": 1.7925736235595346
+    },
+    {
+      "code": "2281",
+      "before": 2343,
+      "after": 2385,
+      "percentage": 1.7925736235595346
+    },
+    {
+      "code": "1812",
+      "before": 1105,
+      "after": 1125,
+      "percentage": 1.8099547511312153
+    },
+    {
+      "code": "2362",
+      "before": 3290,
+      "after": 3349,
+      "percentage": 1.7933130699088196
+    },
+    {
+      "code": "2366",
+      "before": 3659,
+      "after": 3724,
+      "percentage": 1.7764416507242364
+    },
+    {
+      "code": "2363",
+      "before": 6712,
+      "after": 6832,
+      "percentage": 1.7878426698450633
+    },
+    {
+      "code": "2360",
+      "before": 11318,
+      "after": 11521,
+      "percentage": 1.793603110090114
+    },
+    {
+      "code": "1729",
+      "before": 4869,
+      "after": 4957,
+      "percentage": 1.8073526391456207
+    },
+    {
+      "code": "1068",
+      "before": 1842,
+      "after": 1875,
+      "percentage": 1.791530944625408
+    },
+    {
+      "code": "1537",
+      "before": 3222,
+      "after": 3279,
+      "percentage": 1.7690875232774683
+    },
+    {
+      "code": "1536",
+      "before": 6633,
+      "after": 6752,
+      "percentage": 1.7940600030152298
+    },
+    {
+      "code": "1538",
+      "before": 8173,
+      "after": 8319,
+      "percentage": 1.7863697540682733
+    },
+    {
+      "code": "2083",
+      "before": 1162,
+      "after": 1176,
+      "percentage": 1.2048192771084265
+    },
+    {
+      "code": "2393",
+      "before": 41476,
+      "after": 41975,
+      "percentage": 1.2031054103577965
+    },
+    {
+      "code": "1898",
+      "before": 14347,
+      "after": 14520,
+      "percentage": 1.2058270021607198
+    },
+    {
+      "code": "2218",
+      "before": 3142,
+      "after": 3180,
+      "percentage": 1.2094207511139432
+    },
+    {
+      "code": "1480",
+      "before": 3430,
+      "after": 3471,
+      "percentage": 1.1953352769679348
+    },
+    {
+      "code": "3016",
+      "before": 3545,
+      "after": 3588,
+      "percentage": 1.2129760225670028
+    },
+    {
+      "code": "3010",
+      "before": 3545,
+      "after": 3588,
+      "percentage": 1.2129760225670028
+    },
+    {
+      "code": "3011",
+      "before": 10377,
+      "after": 10502,
+      "percentage": 1.2045870675532422
+    },
+    {
+      "code": "3013",
+      "before": 10377,
+      "after": 10502,
+      "percentage": 1.2045870675532422
+    },
+    {
+      "code": "3017",
+      "before": 17006,
+      "after": 17211,
+      "percentage": 1.205456897565571
+    },
+    {
+      "code": "3019",
+      "before": 31130,
+      "after": 31505,
+      "percentage": 1.2046257629296564
+    },
+    {
+      "code": "0548",
+      "before": 4352,
+      "after": 4405,
+      "percentage": 1.2178308823529438
+    },
+    {
+      "code": "0434",
+      "before": 5044,
+      "after": 5105,
+      "percentage": 1.2093576526566174
+    },
+    {
+      "code": "0539",
+      "before": 5044,
+      "after": 5105,
+      "percentage": 1.2093576526566174
+    },
+    {
+      "code": "1414",
+      "before": 8128,
+      "after": 8226,
+      "percentage": 1.2057086614173151
+    },
+    {
+      "code": "2033",
+      "before": 3603,
+      "after": 3646,
+      "percentage": 1.193449902858723
+    },
+    {
+      "code": "1899",
+      "before": 5188,
+      "after": 5251,
+      "percentage": 1.2143407864302347
+    },
+    {
+      "code": "2085",
+      "before": 4324,
+      "after": 4376,
+      "percentage": 1.2025901942645634
+    },
+    {
+      "code": "1900",
+      "before": 7725,
+      "after": 7818,
+      "percentage": 1.2038834951456412
+    },
+    {
+      "code": "2084",
+      "before": 7725,
+      "after": 7818,
+      "percentage": 1.2038834951456412
+    },
+    {
+      "code": "0499",
+      "before": 2854,
+      "after": 2888,
+      "percentage": 1.191310441485638
+    },
+    {
+      "code": "0532",
+      "before": 3603,
+      "after": 3646,
+      "percentage": 1.193449902858723
+    },
+    {
+      "code": "3112",
+      "before": 6918,
+      "after": 7001,
+      "percentage": 1.199768719283023
+    },
+    {
+      "code": "2153",
+      "before": 9224,
+      "after": 9335,
+      "percentage": 1.2033824804856819
+    },
+    {
+      "code": "2116",
+      "before": 4352,
+      "after": 4405,
+      "percentage": 1.2178308823529438
+    },
+    {
+      "code": "0052",
+      "before": 1443,
+      "after": 1461,
+      "percentage": 1.2474012474012364
+    },
+    {
+      "code": "0053",
+      "before": 2200,
+      "after": 2227,
+      "percentage": 1.2272727272727213
+    },
+    {
+      "code": "1557",
+      "before": 2162,
+      "after": 2188,
+      "percentage": 1.2025901942645634
+    },
+    {
+      "code": "1980",
+      "before": 3632,
+      "after": 3676,
+      "percentage": 1.2114537444933848
+    },
+    {
+      "code": "2292",
+      "before": 3336,
+      "after": 3376,
+      "percentage": 1.1990407673860837
+    },
+    {
+      "code": "2289",
+      "before": 2934,
+      "after": 2969,
+      "percentage": 1.192910702113159
+    },
+    {
+      "code": "1241",
+      "before": 496,
+      "after": 502,
+      "percentage": 1.2096774193548487
+    },
+    {
+      "code": "0512",
+      "before": 1878,
+      "after": 1901,
+      "percentage": 1.2247071352502692
+    },
+    {
+      "code": "0513",
+      "before": 3130,
+      "after": 3168,
+      "percentage": 1.2140575079872207
+    }
+  ],
+  "new_codes": [
+    "2094",
+    "3161",
+    "3162",
+    "3163",
+    "3164",
+    "3165",
+    "2126",
+    "2127",
+    "2132",
+    "2133",
+    "2136",
+    "2137",
+    "3062",
+    "3169",
+    "0665",
+    "0666",
+    "7124",
+    "7125",
+    "7126",
+    "7127",
+    "0124",
+    "1264",
+    "1265",
+    "1268",
+    "0615"
+  ],
+  "reactivations": [
+    "1793",
+    "1969",
+    "1970",
+    "1973"
+  ],
+  "retire_from_offer": [
+    "1792"
+  ],
+  "stock_evidence": {
+    "source": "Same-day commercial catalog text; original PDF colors await validation",
+    "available": 693,
+    "unavailable": 130
+  },
+  "catalog_price_code_mismatches": 0,
+  "minimum_large_change_percentage": 5,
+  "large_changes": [
+    {
+      "code": "1217",
+      "before": 2961,
+      "after": 4469,
+      "percentage": 50.928740290442406
+    },
+    {
+      "code": "3020",
+      "before": 26095,
+      "after": 15890,
+      "percentage": -39.10710864150221
+    },
+    {
+      "code": "2124",
+      "before": 6967,
+      "after": 8709,
+      "percentage": 25.00358834505525
+    },
+    {
+      "code": "3118",
+      "before": 28739,
+      "after": 26126,
+      "percentage": -9.092174397160658
+    },
+    {
+      "code": "2334",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2335",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2337",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2338",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2221",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2222",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2225",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "2227",
+      "before": 8320,
+      "after": 7610,
+      "percentage": -8.533653846153843
+    },
+    {
+      "code": "3507",
+      "before": 44463,
+      "after": 41292,
+      "percentage": -7.13177248498752
+    },
+    {
+      "code": "2018",
+      "before": 3027,
+      "after": 3235,
+      "percentage": 6.871489924017182
+    },
+    {
+      "code": "2321",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2322",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2323",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2324",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    },
+    {
+      "code": "2325",
+      "before": 8528,
+      "after": 7952,
+      "percentage": -6.754221388367732
+    }
+  ]
+}

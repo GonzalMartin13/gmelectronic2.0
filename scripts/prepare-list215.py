@@ -1,8 +1,13 @@
-import json,pathlib,re,hashlib,base64,gzip,io,collections,requests,fitz
+import os,json,pathlib,re,hashlib,base64,gzip,io,collections,requests,fitz
 from PIL import Image,ImageDraw
 R=pathlib.Path(__file__).resolve().parents[1]; expected=json.loads((R/'catalog/expected-list215.json').read_text()); wanted={r['code']:r for r in expected['rows']}
-resp=requests.get('https://www.fastec.com.ar/importacion.pdf',timeout=120,headers={'User-Agent':'GM-Electronics-Catalog/215','Cache-Control':'no-cache'});resp.raise_for_status();data=resp.content
-assert data.startswith(b'%PDF-'),('Supplier did not return PDF',resp.url,resp.status_code,resp.headers.get('Content-Type'),data[:600].decode('utf8','replace'))
+local=os.environ.get('GM_CATALOG_SOURCE_PATH')
+if local:
+ data=pathlib.Path(local).read_bytes()
+else:
+ resp=requests.get('https://www.fastec.com.ar/importacion.pdf',timeout=120,headers={'User-Agent':'GM-Electronics-Catalog/215','Cache-Control':'no-cache'});resp.raise_for_status();data=resp.content
+assert hashlib.sha256(data).hexdigest()=='7ff092079ed762e0df81acdbdf9101c35bcd03b0e6e464a7cc25d715a2cfe6fa','Original source checksum differs from verified attachment backup'
+assert data.startswith(b'%PDF-'),'Supplier did not return PDF'
 doc=fitz.open(stream=data,filetype='pdf');cover=doc[0].get_text()
 assert re.search(r'LISTA:\s*215\b',cover) and re.search(r'15\s*/\s*12\s*/\s*26',cover),'Supplier online version differs from attachment'
 assert len(data)==expected['attachment_bytes'] and len(doc)==117,('Supplier PDF size/version changed',len(data),len(doc))
