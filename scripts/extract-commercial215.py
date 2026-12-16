@@ -17,7 +17,7 @@ for page in doc:
   y0=45 if row==0 else ys[row-1]+30
   ims=[im for im in page.get_image_info(xrefs=True)if im['xref'] and x0<(im['bbox'][0]+im['bbox'][2])/2<x1 and y0<(im['bbox'][1]+im['bbox'][3])/2<rect.y0 and (im['bbox'][3]-im['bbox'][1])>15]
   assert ims,('No matching photo',code,rect,xs,ys)
-  im=max(ims,key=lambda a:fitz.Rect(a['bbox']).get_area()); b=doc.extract_image(im['xref'])['image'];image=Image.open(io.BytesIO(b)).convert('RGB');image.thumbnail((1000,850));buf=io.BytesIO();image.save(buf,format='JPEG',quality=90,optimize=True);b=buf.getvalue();sha=hashlib.sha256(b).hexdigest();path='images/f215-'+code+'-'+sha[:10]+'.jpg'
+  im=max(ims,key=lambda a:(a['bbox'][2]-a['bbox'][0])*(a['bbox'][3]-a['bbox'][1])); b=doc.extract_image(im['xref'])['image'];image=Image.open(io.BytesIO(b)).convert('RGB');image.thumbnail((1000,850));buf=io.BytesIO();image.save(buf,format='JPEG',quality=90,optimize=True);b=buf.getvalue();sha=hashlib.sha256(b).hexdigest();path='images/f215-'+code+'-'+sha[:10]+'.jpg'
   images[path]=base64.b64encode(b).decode();manifest[code]={'path':path,'sha256':sha,'bytes':len(b),'catalog_page':page.number+1}
 assert set(manifest)==wanted,(len(manifest),wanted-set(manifest))
 (R/'catalog/list215-images.json.gz.b64').write_text(base64.b64encode(gzip.compress(json.dumps(images).encode())).decode());(R/'catalog/list215-image-manifest.json').write_text(json.dumps(manifest,indent=2))
