@@ -4,13 +4,13 @@ export const FEATURED_REVISION='2026-12-15-list215-prices';
 export const FEATURED_LIST_DATE='2026-12-15';
 export const FEATURED_BOARDS=[
  {id:'carga',brand:'KOSMO · SOUL · NOGA',title:'Cargá a tu manera',description:'USB, carga rápida e inalámbrica Qi.',poster:'/promos/carga-20261118.webp',items:[
-  {code:'2218',label:'Kosmo 2A · USB',note:'Económico · sin cable',available:true,posterPrice:3180},
+  {code:'2218',label:'Kosmo 2A · USB',note:'Económico · sin cable',available:false,posterPrice:3180},
   {code:'4507',label:'Soul PD 20 W · USB-C',note:'Carga rápida · sin cable',available:true,posterPrice:6276},
   {code:'1986',label:'Noga NG-Q05 · Qi',note:'Inalámbrico · para equipos Qi',available:true,posterPrice:8970}
  ]},
  {id:'netmak-bluetooth',brand:'NETMAK',title:'Netmak, sin cables',description:'Tres opciones de auriculares Bluetooth.',poster:'/promos/netmak-bluetooth-20261118.webp',items:[
   {code:'7014',label:'Netmak NM-MELOW',note:'Azul · Bluetooth 5.3',available:true,posterPrice:14520},
-  {code:'7019',label:'Netmak NM-BIZA',note:'Azul · display de batería',available:true,posterPrice:17746},
+  {code:'7019',label:'Netmak NM-BIZA',note:'Azul · display de batería',available:false,posterPrice:17746},
   {code:'7022',label:'Netmak NM-SMART',note:'Pantalla táctil · ANC',available:false,posterPrice:24200}
  ]},
  {id:'parlantes',brand:'NOGA · NETMAK · JBL',title:'Parlantes para llevar',description:'Tres parlantes portátiles para elegir.',poster:'/promos/parlantes-20261118.webp',items:[

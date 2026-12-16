@@ -22,7 +22,7 @@ jobs:
       - run: node scripts/verify-price215.mjs
       - run: |
           for i in $(seq 1 40); do
-            if curl -fsS https://gmelectronic2-0.vercel.app/price-verification-215.json | grep -q '2026-12-15'; then exit 0; fi
+            if curl -fsS https://gmelectronic2-0.vercel.app/price-verification-215.json | grep -Eq '"codes"[[:space:]]*:[[:space:]]*823'; then exit 0; fi
             sleep 10
           done
           exit 1
